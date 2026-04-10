@@ -5,6 +5,8 @@ using AiResumeScreeningApi.Repositories.Interfaces;
 using AiResumeScreeningApi.Services;
 using AiResumeScreeningApi.Services.Interfaces;
 using Microsoft.EntityFrameworkCore;
+using AutoMapper;
+using Microsoft.Extensions.DependencyInjection;
 
 namespace AiResumeScreeningApi
 {
@@ -23,9 +25,15 @@ namespace AiResumeScreeningApi
             // builder.Services.AddScoped<IResumeRepository, ResumeRepository>(); // add later
             builder.Services.AddScoped<IJobService, JobService>();
             builder.Services.AddScoped<IAiMatchingService, AiMatchingService>();
+            builder.Services.AddScoped<IAdminRepository, AdminRepository>();
+            builder.Services.AddScoped<IAdminService, AdminService>();
 
             // Automapper
-            builder.Services.AddAutoMapper(typeof(MappingProfiles).Assembly);
+            builder.Services.AddAutoMapper(
+                cfg => { },
+                typeof(MappingProfiles)
+            );
+
 
             // Add services to the container.
 

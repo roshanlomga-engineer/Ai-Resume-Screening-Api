@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AiResumeScreeningApi.Test/AiResumeScreeningApi.Test.csproj" Id="6f6d9b00-bc5e-4fa5-ad6f-dc183846160b" />
   <Project Path="AiResumeScreeningApi/AiResumeScreeningApi.csproj" />
 </Solution>
